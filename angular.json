@@ -2,6 +2,7 @@
   "$schema": "./node_modules/nx/schemas/workspace-schema.json",
   "version": 2,
   "projects": {
+<<<<<<< Updated upstream
     "@app/elements/base/authorisation": "libs/elements/base/authorisation",
     "@app/elements/base/configuration": "libs/elements/base/configuration",
     "@app/elements/base/date-time": "libs/elements/base/date-time",
@@ -128,6 +129,175 @@
     "util-ngfi-infinite-scroll": "libs/util/ngfi/infinite-scroll",
     "util-ngfi-multi-lang": "libs/util/ngfi/multi-lang",
     "util-ngfi-state": "libs/util/ngfi/state"
+=======
+    "elements-forms-form-fields": { "root": "libs/elements/forms/form-fields" },
+    "elements-forms-validators": { "root": "libs/elements/forms/validators" },
+    "elements-layout-page-headers": { "root": "libs/elements/layout/page-headers" },
+    "elements-modals": { "root": "libs/elements/modals" },
+    "features-activities": { "root": "libs/features/activities" },
+    "features-budgetting-budget-explorer-burnchart": { "root": "libs/features/budgetting/budget-explorer-burnchart" },
+    "features-budgetting-budget-planning": { "root": "libs/features/budgetting/budget-planning" },
+    "features-finance-banking-activate-banking": { "root": "libs/features/finance/banking/activate-banking" },
+    "features-finance-banking-allocations": { "root": "libs/features/finance/banking/allocations" },
+    "features-finance-banking-main": { "root": "libs/features/finance/banking/main" },
+    "features-finance-business-companies-create": { "root": "libs/features/finance/business/companies/create" },
+    "features-finance-business-companies-details-activities": { "root": "libs/features/finance/business/companies/details/activities" },
+    "features-finance-business-companies-details-contacts": { "root": "libs/features/finance/business/companies/details/contacts" },
+    "features-finance-business-companies-details-edit": { "root": "libs/features/finance/business/companies/details/edit" },
+    "features-finance-business-companies-details-invoices": { "root": "libs/features/finance/business/companies/details/invoices" },
+    "features-finance-business-companies-details-opportunities": { "root": "libs/features/finance/business/companies/details/opportunities" },
+    "features-finance-business-companies-details-view": { "root": "libs/features/finance/business/companies/details/view" },
+    "features-finance-business-companies-main": { "root": "libs/features/finance/business/companies/main" },
+    "features-finance-business-contacts-create": { "root": "libs/features/finance/business/contacts/create" },
+    "features-finance-business-contacts-details-activities": { "root": "libs/features/finance/business/contacts/details/activities" },
+    "features-finance-business-contacts-details-edit": { "root": "libs/features/finance/business/contacts/details/edit" },
+    "features-finance-business-contacts-details-invoices": { "root": "libs/features/finance/business/contacts/details/invoices" },
+    "features-finance-business-contacts-details-opportunities": { "root": "libs/features/finance/business/contacts/details/opportunities" },
+    "features-finance-business-contacts-details-view": { "root": "libs/features/finance/business/contacts/details/view" },
+    "features-finance-business-contacts-main": { "root": "libs/features/finance/business/contacts/main" },
+    "features-finance-business-invoices-details-invoice-documents": { "root": "libs/features/finance/business/invoices/details/invoice-documents" },
+    "features-finance-business-invoices-details-view": { "root": "libs/features/finance/business/invoices/details/view" },
+    "features-finance-business-invoices-main": { "root": "libs/features/finance/business/invoices/main" },
+    "features-finance-business-main": { "root": "libs/features/finance/business/main" },
+    "features-finance-business-opportunities-create": { "root": "libs/features/finance/business/opportunities/create" },
+    "features-finance-business-opportunities-details-activities": { "root": "libs/features/finance/business/opportunities/details/activities" },
+    "features-finance-business-opportunities-details-edit": { "root": "libs/features/finance/business/opportunities/details/edit" },
+    "features-finance-business-opportunities-details-view": { "root": "libs/features/finance/business/opportunities/details/view" },
+    "features-finance-business-opportunities-main": { "root": "libs/features/finance/business/opportunities/main" },
+    "features-finance-operations-budgets": { "root": "libs/features/finance/operations/budgets" },
+    "features-finance-operations-expenses": { "root": "libs/features/finance/operations/expenses" },
+    "features-finance-operations-main": { "root": "libs/features/finance/operations/main" },
+    "features-finance-operations-payments": { "root": "libs/features/finance/operations/payments" },
+    "features-notes": { "root": "libs/features/notes" },
+    "features-shared-components-modals": { "root": "libs/features/shared/components/modals" },
+    "functions-api-finance-banking-ponto-connect": { "root": "libs/functions/api/finance/banking/ponto-connect" },
+    "functions-api-finance-banking-shared": { "root": "libs/functions/api/finance/banking/shared" },
+    "functions-data-db": { "root": "libs/functions/data/db" },
+    "functions-finance-budgeting": { "root": "libs/functions/finance/budgeting" },
+    "functions-finance-manage-common": { "root": "libs/functions/finance/manage/common" },
+    "functions-finance-manage-expenses": { "root": "libs/functions/finance/manage/expenses" },
+    "functions-finance-manage-invoices": { "root": "libs/functions/finance/manage/invoices" },
+    "functions-finance-manage-payments": { "root": "libs/functions/finance/manage/payments" },
+    "functions-pubsub": { "root": "libs/functions/pubsub" },
+    "kujali": {
+      "root": "apps/kujali",
+      "name": "kujali",
+      "projectType": "application",
+      "sourceRoot": "apps/kujali/src",
+      "prefix": "kujali",
+      "targets": {
+        "build": {
+          "executor": "@angular-devkit/build-angular:browser",
+          "outputs": ["{options.outputPath}"],
+          "options": {
+            "outputPath": "dist/apps/kujali",
+            "index": "apps/kujali/src/index.html",
+            "main": "apps/kujali/src/main.ts",
+            "tsConfig": "apps/kujali/tsconfig.app.json",
+            "inlineStyleLanguage": "scss",
+            "assets": ["apps/kujali/src/favicon.ico", "apps/kujali/src/assets"],
+            "styles": [
+              "libs/elements/theming/_theme.scss",
+              "libs/elements/theming/_variables.scss",
+              "apps/kujali/src/styles.scss"
+            ],
+            "stylePreprocessorOptions": {
+              "includePaths": ["libs/elements/theming"]
+            },
+            "scripts": []
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                { "type": "initial", "maximumWarning": "1mb", "maximumError": "3mb" },
+                { "type": "anyComponentStyle", "maximumWarning": "2kb", "maximumError": "3mb" }
+              ],
+              "fileReplacements": [
+                {
+                  "replace": "apps/kujali/src/environments/environment.ts",
+                  "with": "apps/kujali/src/environments/environment.prod.ts"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "development": {
+              "buildOptimizer": false,
+              "optimization": false,
+              "vendorChunk": true,
+              "extractLicenses": false,
+              "sourceMap": true,
+              "namedChunks": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "executor": "@angular-devkit/build-angular:dev-server",
+          "configurations": {
+            "production": { "browserTarget": "kujali:build:production" },
+            "development": { "browserTarget": "kujali:build:development" }
+          },
+          "defaultConfiguration": "development"
+        },
+        "extract-i18n": { "executor": "@angular-devkit/build-angular:extract-i18n", "options": { "browserTarget": "kujali:build" } },
+        "lint": { "executor": "@nrwl/linter:eslint", "options": { "lintFilePatterns": ["apps/kujali/**/*.ts", "apps/kujali/**/*.html"] } },
+        "test": { "executor": "@nrwl/jest:jest", "outputs": ["{workspaceRoot}/coverage/apps/kujali"], "options": { "jestConfig": "apps/kujali/jest.config.ts", "passWithNoTests": true } }
+      }
+    },
+    "kujali-functions": { "root": "apps/kujali-functions" },
+    "model-budgetting-notes-budget-notes": { "root": "libs/model/budgetting/notes/budget-notes" },
+    "model-data-db": { "root": "libs/model/data/db" },
+    "model-finance-accounts-main": { "root": "libs/model/finance/accounts/main" },
+    "model-finance-activities-base": { "root": "libs/model/finance/activities/base" },
+    "model-finance-allocations": { "root": "libs/model/finance/allocations" },
+    "model-finance-banking-base": { "root": "libs/model/finance/banking/base" },
+    "model-finance-banking-ponto": { "root": "libs/model/finance/banking/ponto" },
+    "model-finance-companies-base": { "root": "libs/model/finance/companies/base" },
+    "model-finance-contacts-base": { "root": "libs/model/finance/contacts/base" },
+    "model-finance-invoices-base": { "root": "libs/model/finance/invoices/base" },
+    "model-finance-notes-base": { "root": "libs/model/finance/notes/base" },
+    "model-finance-operations-expenses": { "root": "libs/model/finance/operations/expenses" },
+    "model-finance-opportunities-base": { "root": "libs/model/finance/opportunities/base" },
+    "model-finance-payments": { "root": "libs/model/finance/payments" },
+    "model-finance-planning-budget-grouping": { "root": "libs/model/finance/planning/budget-grouping" },
+    "model-finance-planning-budget-rendering": { "root": "libs/model/finance/planning/budget-rendering" },
+    "model-finance-planning-budget-rendering-state": { "root": "libs/model/finance/planning/budget-rendering-state" },
+    "model-roles-base": { "root": "libs/model/roles/base" },
+    "model-tags-base": { "root": "libs/model/tags/base" },
+    "private-state-organisation": { "root": "libs/private/state/organisation" },
+    "state-data-firebase": { "root": "libs/state/data/firebase" },
+    "state-files-base": { "root": "libs/state/files/base" },
+    "state-finance-activities-base": { "root": "libs/state/finance/activities/base" },
+    "state-finance-allocations": { "root": "libs/state/finance/allocations" },
+    "state-finance-banking": { "root": "libs/state/finance/banking" },
+    "state-finance-base": { "root": "libs/state/finance/base" },
+    "state-finance-budgetting-results": { "root": "libs/state/finance/budgetting/results" },
+    "state-finance-companies-base": { "root": "libs/state/finance/companies/base" },
+    "state-finance-contacts-base": { "root": "libs/state/finance/contacts/base" },
+    "state-finance-cost-types": { "root": "libs/state/finance/cost-types" },
+    "state-finance-invoices-base": { "root": "libs/state/finance/invoices/base" },
+    "state-finance-notes-base": { "root": "libs/state/finance/notes/base" },
+    "state-finance-operations-expenses": { "root": "libs/state/finance/operations/expenses" },
+    "state-finance-opportunities-base": { "root": "libs/state/finance/opportunities/base" },
+    "state-finance-payments-base": { "root": "libs/state/finance/payments/base" },
+    "state-roles-base": { "root": "libs/state/roles/base" },
+    "state-tags-base": { "root": "libs/state/tags/base" },
+    "util-iote-bricks": { "root": "libs/util/iote/bricks" },
+    "util-iote-bricks-angular": { "root": "libs/util/iote/bricks-angular" },
+    "util-iote-cqrs": { "root": "libs/util/iote/cqrs" },
+    "util-iote-exceptions": { "root": "libs/util/iote/exceptions" },
+    "util-iote-local-persistance": { "root": "libs/util/iote/local-persistance" },
+    "util-iote-state": { "root": "libs/util/iote/state" },
+    "util-iote-time": { "root": "libs/util/iote/time" },
+    "util-iote-ui-workflows": { "root": "libs/util/iote/ui-workflows" },
+    "util-ngfi-admin-data": { "root": "libs/util/ngfi/admin-data" },
+    "util-ngfi-angular": { "root": "libs/util/ngfi/angular" },
+    "util-ngfi-firestore-qbuilder": { "root": "libs/util/ngfi/firestore-qbuilder" },
+    "util-ngfi-functions": { "root": "libs/util/ngfi/functions" },
+    "util-ngfi-infinite-scroll": { "root": "libs/util/ngfi/infinite-scroll" },
+    "util-ngfi-multi-lang": { "root": "libs/util/ngfi/multi-lang" },
+    "util-ngfi-state": { "root": "libs/util/ngfi/state" }
+>>>>>>> Stashed changes
   },
   "defaultProject": "kujali"
 }
